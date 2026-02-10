@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-german-philosophical-dialogue-exile-diaspora",
+  "title": "The Gravity of Exile",
+  "tagline": "In a Zurich café, two philosophers debate the nature of leaving, as a man chooses between the slow amputation of home and the cold physics of escape.",
+  "target_words": 71830,
+  "actual_words": 71830,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Philosophy of Exile",
+    "Language as Homeland and Cage",
+    "Intellectual Freedom vs. Conformity",
+    "The Melancholy of Diaspora"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Silver-Grey Exhalation",
+      "words": 6530
+    },
+    {
+      "ch": 2,
+      "title": "A Rolling Coffin of Velvet",
+      "words": 6530
+    },
+    {
+      "ch": 3,
+      "title": "A Rumour Slowly Solidifying",
+      "words": 6530
+    },
+    {
+      "ch": 4,
+      "title": "The Diagram of a Trap",
+      "words": 6530
+    },
+    {
+      "ch": 5,
+      "title": "The Silence of Waiting",
+      "words": 6530
+    },
+    {
+      "ch": 6,
+      "title": "The Smell of Something Done",
+      "words": 6530
+    },
+    {
+      "ch": 7,
+      "title": "A Tactical Rain",
+      "words": 6530
+    },
+    {
+      "ch": 8,
+      "title": "A Propagated Error",
+      "words": 6530
+    },
+    {
+      "ch": 9,
+      "title": "The Taste of Iron",
+      "words": 6530
+    },
+    {
+      "ch": 10,
+      "title": "A Different Kind of Sound",
+      "words": 6530
+    },
+    {
+      "ch": 11,
+      "title": "The Cold With Memory",
+      "words": 6530
+    }
+  ]
+}
